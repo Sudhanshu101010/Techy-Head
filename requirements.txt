@@ -1,0 +1,5 @@
+anthropic
+SpeechRecognition
+PyAudio
+pyttsx3
+pynput
